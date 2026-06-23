@@ -1,0 +1,30 @@
+name: zapmath
+description: Math education app for kids — fast, fun, adaptive.
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.3.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  # State management
+  provider: ^6.1.2
+  # Local storage for scores / progress
+  shared_preferences: ^2.3.2
+  # Lottie animations for celebrations
+  lottie: ^3.1.2
+  # Audio feedback
+  audioplayers: ^6.1.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^4.0.0
+
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/sounds/
+    - assets/animations/
